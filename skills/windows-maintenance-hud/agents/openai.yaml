@@ -1,0 +1,7 @@
+interface:
+  display_name: "Windows Maintenance HUD"
+  short_description: "Build safe transparent Windows HUDs for local status and wrapper-controlled actions."
+  brand_color: "#38BDF8"
+  default_prompt: "Use $windows-maintenance-hud to adapt or review a PowerShell/WPF desktop HUD that monitors Windows, proxy status, and model/profile wrappers without exposing secrets."
+policy:
+  allow_implicit_invocation: true

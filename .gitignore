@@ -1,0 +1,11 @@
+*.log
+*.tmp
+*-state.json
+*.local.json
+.env
+auth.json
+config.local.*
+screenshots/
+dist/
+node_modules/
+__pycache__/
